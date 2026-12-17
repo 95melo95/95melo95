@@ -1,16 +1,28 @@
-## Hi there 👋
+<p align="center">
+  <img src="logo-github-95melo95-anime.gif" alt="95melo95" width="480">
+</p>
 
-<!--
-**95melo95/95melo95** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Building practical tools, between two job sites.</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  Kitchen installer &amp; architectural covering specialist in Île-de-France,<br>
+  PC tinkerer since the Amstrad CPC days — still the same fire. 🔥
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### What I build
+
+- 🛠️ **Tools for my own trade** — quoting, kitchen design and invoicing apps, made lean: only what's needed, no gas factory.
+- 🎨 **Visual work** — graphic design eye, black & gold, everything at our image.
+- 🤖 **Automation** — small scripts and robots that take repetitive work off my plate.
+
+### How I work
+
+> Calculate fast, announce at the right time.
+> Small validated steps, one notch at a time.
+
+- 📍 Île-de-France, France
+- 🌐 [coverstyle-covering.com](https://coverstyle-covering.com)
+
+<p align="center"><sub>Partout et nulle part. ✨</sub></p>
